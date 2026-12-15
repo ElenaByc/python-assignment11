@@ -12,3 +12,27 @@ st.markdown("**Bold** and *italic* text")  # Markdown lets you add simple format
 st.write("Automatic data display")  # Streamlit's flexible method — handles strings, numbers, dataframes, and more
 st.code("print('Hello World')", language='python')  # Nicely formats code blocks with syntax highlighting
 st.latex(r"\int_{a}^{b} x^2 dx")  # Renders LaTeX math formulas — great for equations
+
+# Text input
+st.header("Section 2")
+name = st.text_input("Enter your name", "Amara Diallo")
+description = st.text_area("Description", "Write something...")
+
+# Numeric input
+age = st.number_input("Age", min_value=0, max_value=120, value=25)
+score = st.slider("Score", 0, 100, 50)
+
+# Selection widgets
+option = st.selectbox("Choose an option", ["A", "B", "C"])
+options = st.multiselect("Multiple options", ["X", "Y", "Z"])
+
+# Date and time
+date = st.date_input("Select date")
+time = st.time_input("Select time")
+
+# Buttons and checkbox
+if st.button("Click me"):
+    st.write("Button clicked!")
+
+if st.checkbox("Show/Hide"):
+    st.write("Visible content")
